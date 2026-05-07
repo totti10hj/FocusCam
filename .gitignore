@@ -1,0 +1,23 @@
+# Build files
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Large media files (optional - uncomment if needed)
+# *.mp4
+# *.jpg
+# *.png
